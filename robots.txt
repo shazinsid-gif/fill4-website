@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.fill4.in/sitemap.xml
